@@ -94,12 +94,12 @@ export const Navbar = () => {
       >
         {/* Logo */}
         <div className="flex items-center gap-3">
-          <div className="w-8 h-8 bg-[#0c1b2a] rounded">
-            <img
-              src="/transparent-logo.png"
-              alt="VyomSoft Logo"
-              className="w-8 h-8 object-contain"
-            />
+          <div className="w-10 h-10 shrink-0 bg-[#0c1b2a] rounded-md flex items-center justify-center p-1">
+          <img
+            src="/transparent-logo.png"
+            alt="VyomSoft Logo"
+            className="h-10 w-auto shrink-0 object-contain scale-[1.75]"
+          />
           </div>
           <Link
             to="/"
