@@ -7,12 +7,12 @@ export const Footer = () => {
         <div className="grid md:grid-cols-3 gap-8 mb-8">
           <div>
             <div className="flex items-center gap-3 mb-4">
-              <div className="w-8 h-8 bg-[#0c1b2a] rounded">
-                <img
-                  src="/transparent-logo.png"
-                  alt="VyomSoft Logo"
-                  className="w-8 h-8 object-contain"
-                />
+              <div className="w-12 h-12 shrink-0 bg-[#0c1b2a] rounded-md flex items-center justify-center p-1">
+              <img
+                src="/transparent-logo.png"
+                alt="VyomSoft Logo"
+                className="h-12 w-auto shrink-0 object-contain scale-125"
+              />
               </div>
               <span className="text-xl font-bold text-slate-800">VyomSoft</span>
             </div>
